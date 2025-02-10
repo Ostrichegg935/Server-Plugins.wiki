@@ -1,4 +1,5 @@
 How to Earn In-Game Money with Spawners and Item Selling in Minecraft
+To access the shop, use the ingame command : /shop
 
 Farm Efficiently with Spawners:
 
