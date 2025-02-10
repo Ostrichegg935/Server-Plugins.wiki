@@ -1,3 +1,6 @@
+If you leave a claim unattended for 2+ Weeks it will despawn, leaving it all unclaimed which could result in your stuff getting taken.
+
+
 * /claim : Claim a territory
 
 *  /claim setname (old name, usually claim-0) (New Name) : Changes your claim name 
