@@ -25,5 +25,6 @@ Efficient farming and smart trading are the keys to becoming rich in Minecraft!
 
 
 
+![2025-02-10_19 36 02](https://github.com/user-attachments/assets/8344da72-eab2-4488-b714-936fcea7e745)
 
-![cc216ae39fb160861baf8b242f0005db3c63e0a1](https://github.com/user-attachments/assets/aa6f5daf-a637-47d3-ad1a-e636661c9d6c)
+
