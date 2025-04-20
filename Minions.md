@@ -2,7 +2,7 @@
 
 All minions can be purchased from the NPC in spawn, each Minion can be upgraded by using in game currency.
 Each minion will need its own tool! These tools will loose durability!
-Miner minion uses PICKAXES
+Miner minion uses PICKAXES, this can only be used for a cobblestone generator!!!
 Lumberjack uses AXES
 Farmer uses HOES
 Seller uses BOWS
