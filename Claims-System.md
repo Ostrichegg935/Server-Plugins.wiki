@@ -1,4 +1,8 @@
 If you leave a claim unattended for 2+ Weeks it will despawn, leaving it all unclaimed which could result in your stuff getting taken.
+The standard amount of chunks per claim is 250, with each player having access to two of these (500 Chunks Total)
+Each claim will have access to 5 members! 
+VIP's Will get 4 claims, with the max chunks claimable per claim set to 500 (Total 2000)
+VIP's will also have the added benefit of having up to 10 players in each claim! 
 
 
 * /claim : Claim a territory
